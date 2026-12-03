@@ -1,4 +1,4 @@
-# vixa ESTUDIO
+# VIXA ESTUDIO
 
 Sitio web de **vixa ESTUDIO**, estudio de comunicación visual en Ventanas, Los Ríos, Ecuador. Presenta los servicios de la marca, sus planes de redes sociales, paquetes para eventos y una muestra de trabajos.
 
